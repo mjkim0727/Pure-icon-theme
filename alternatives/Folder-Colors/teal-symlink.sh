@@ -25,6 +25,8 @@ ln -s folder-teal-pictures-open.svg folder-pictures-open.svg;
 ln -s folder-teal-pictures.svg folder-pictures.svg;
 ln -s folder-teal-photos.svg folder-photos.svg;
 ln -s folder-teal-photos-open.svg folder-photos-open.svg;
+ln -s folder-teal-projects.svg folder-projects.svg;
+ln -s folder-teal-projects-open.svg folder-projects-open.svg;
 ln -s folder-teal-publicshare.svg folder-publicshare.svg;
 ln -s folder-teal-publicshare.svg folder-public.svg;
 ln -s folder-teal-publicshare-open.svg folder-public-open.svg;
