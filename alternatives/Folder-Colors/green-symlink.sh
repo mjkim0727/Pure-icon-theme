@@ -3,6 +3,8 @@
 ln -s user-green-home.svg user-home.svg;
 ln -s user-green-home-open.svg user-home-open.svg;
 ln -s user-green-desktop.svg user-desktop.svg;
+ln -s folder-green-appimage.svg folder-appimage.svg
+ln -s folder-green-appimage-open.svg folder-appimage-open.svg
 ln -s folder-green-documents.svg folder-documents.svg;
 ln -s folder-green-documents-open.svg folder-documents-open.svg;
 ln -s folder-green-download-open.svg folder-download-open.svg;
@@ -23,6 +25,8 @@ ln -s folder-green-network-open.svg folder-remote-open.svg;
 ln -s folder-green-open.svg folder-open.svg;
 ln -s folder-green-pictures-open.svg folder-pictures-open.svg;
 ln -s folder-green-pictures.svg folder-pictures.svg;
+ln -s folder-green-projects.svg folder-projects.svg;
+ln -s folder-green-projects-open.svg folder-projects-open.svg
 ln -s folder-green-photos.svg folder-photos.svg;
 ln -s folder-green-photos-open.svg folder-photos-open.svg;
 ln -s folder-green-projects.svg folder-projects.svg;

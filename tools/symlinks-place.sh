@@ -73,6 +73,8 @@ ln -s folder-yellow-template-open.svg folder-yellow-templates-open.svg;
 ln -s user-blue-home.svg user-home.svg;
 ln -s user-blue-home-open.svg user-home-open.svg;
 ln -s user-blue-desktop.svg user-desktop.svg;
+ln -s folder-blue-appimage.svg folder-appimage.svg
+ln -s folder-blue-appimage-open.svg folder-appimage-open.svg
 ln -s folder-blue-documents.svg folder-documents.svg;
 ln -s folder-blue-documents-open.svg folder-documents-open.svg;
 ln -s folder-blue-download-open.svg folder-download-open.svg;

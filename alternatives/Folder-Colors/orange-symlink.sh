@@ -3,6 +3,8 @@
 ln -s user-orange-home.svg user-home.svg;
 ln -s user-orange-home-open.svg user-home-open.svg;
 ln -s user-orange-desktop.svg user-desktop.svg;
+ln -s folder-orange-appimage.svg folder-appimage.svg
+ln -s folder-orange-appimage-open.svg folder-appimage-open.svg
 ln -s folder-orange-documents.svg folder-documents.svg;
 ln -s folder-orange-documents-open.svg folder-documents-open.svg;
 ln -s folder-orange-download-open.svg folder-download-open.svg;
@@ -23,6 +25,8 @@ ln -s folder-orange-network-open.svg folder-remote-open.svg;
 ln -s folder-orange-open.svg folder-open.svg;
 ln -s folder-orange-pictures-open.svg folder-pictures-open.svg;
 ln -s folder-orange-pictures.svg folder-pictures.svg;
+ln -s folder-orange-projects.svg folder-projects.svg;
+ln -s folder-orange-projects-open.svg folder-projects-open.svg
 ln -s folder-orange-photos.svg folder-photos.svg;
 ln -s folder-orange-photos-open.svg folder-photos-open.svg;
 ln -s folder-orange-projects.svg folder-projects.svg;

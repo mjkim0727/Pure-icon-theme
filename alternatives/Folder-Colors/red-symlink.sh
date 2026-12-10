@@ -3,6 +3,8 @@
 ln -s user-red-home.svg user-home.svg;
 ln -s user-red-home-open.svg user-home-open.svg;
 ln -s user-red-desktop.svg user-desktop.svg;
+ln -s folder-red-appimage.svg folder-appimage.svg
+ln -s folder-red-appimage-open.svg folder-appimage-open.svg
 ln -s folder-red-documents.svg folder-documents.svg;
 ln -s folder-red-documents-open.svg folder-documents-open.svg;
 ln -s folder-red-download-open.svg folder-download-open.svg;
@@ -23,6 +25,8 @@ ln -s folder-red-network-open.svg folder-remote-open.svg;
 ln -s folder-red-open.svg folder-open.svg;
 ln -s folder-red-pictures-open.svg folder-pictures-open.svg;
 ln -s folder-red-pictures.svg folder-pictures.svg;
+ln -s folder-red-projects.svg folder-projects.svg;
+ln -s folder-red-projects-open.svg folder-projects-open.svg
 ln -s folder-red-photos.svg folder-photos.svg;
 ln -s folder-red-photos-open.svg folder-photos-open.svg;
 ln -s folder-red-projects.svg folder-projects.svg;
