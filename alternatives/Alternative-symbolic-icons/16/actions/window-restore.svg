@@ -24,11 +24,11 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="50.4375"
-     inkscape:cx="7.9900867"
-     inkscape:cy="7.9801735"
-     inkscape:window-width="1920"
-     inkscape:window-height="1010"
+     inkscape:zoom="36.625"
+     inkscape:cx="7.9863481"
+     inkscape:cy="8"
+     inkscape:window-width="1440"
+     inkscape:window-height="831"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -45,10 +45,12 @@
      id="rect339"
      style="fill:currentColor"
      class="ColorScheme-Text"
-     d="M 7,4 C 6.4460006,4 6,4.4460006 6,5 v 4 c 0,0.553999 0.4460006,1 1,1 h 4 c 0.553999,0 1,-0.446001 1,-1 V 5 C 12,4.4460006 11.553999,4 11,4 Z m 0,1 h 4 V 9 H 7 Z" />
+     d="M 6,3 C 5.4460006,3 5,3.4460006 5,4 v 6 c 0,0.553999 0.4460006,1 1,1 h 6 c 0.553999,0 1,-0.446001 1,-1 V 4 C 13,3.4460006 12.553999,3 12,3 Z m 0,1 h 6 v 6 H 6 Z"
+     sodipodi:nodetypes="sssssssssccccc" />
   <path
      id="rect1744"
      style="fill:currentColor"
      class="ColorScheme-Text"
-     d="m 9,12 c 0.5539994,0 1,-0.446001 1,-1 H 5 V 6 C 4.446001,6 4,6.446001 4,7 v 4 c 0,0.553999 0.446001,1 1,1 z" />
+     d="m 10,13 c 0.553999,0 1,-0.446001 1,-1 H 4 V 5 C 3.446001,5 3,5.446001 3,6 v 6 c 0,0.553999 0.446001,1 1,1 z"
+     sodipodi:nodetypes="scccssss" />
 </svg>
