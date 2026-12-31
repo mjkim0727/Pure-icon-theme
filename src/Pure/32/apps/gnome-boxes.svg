@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32.000002"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="gnome-boxes.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="18.375"
+     inkscape:cx="15.972789"
+     inkscape:cy="16"
+     inkscape:window-width="1440"
+     inkscape:window-height="833"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#4852"
+       id="linearGradient4"
+       x1="16"
+       y1="30"
+       x2="16"
+       y2="2"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       id="4852">
+      <stop
+         style="stop-color:#272727;stop-opacity:1;"
+         offset="0"
+         id="stop14555" />
+      <stop
+         style="stop-color:#5d5d5d;stop-opacity:1;"
+         offset="1"
+         id="stop14557" />
+    </linearGradient>
+  </defs>
+  <rect
+     style="fill:#000000;stroke-width:1.75;opacity:0.2"
+     id="rect1"
+     width="28"
+     height="28"
+     x="2"
+     y="3"
+     ry="6" />
+  <rect
+     style="fill:url(#linearGradient4)"
+     id="rect2"
+     width="28"
+     height="28"
+     x="2"
+     y="2"
+     ry="6" />
+  <path
+     d="m 8,11.828355 v 8.34327 l 3.828361,3.828414 h 8.343278 L 24,20.171625 v -8.34327 L 20.173593,7.9999015 h -8.345232 z m 3.828361,-2.8282985 h 8.343278 c 0.09272,0.262693 0.221563,1.5112805 0.382828,1.7384075 l -1.408258,1.408259 -2.058677,0.853629 h -2.171156 l -2.060626,-0.85163 -1.410218,-1.410217 c 0.161265,-0.227127 0.290117,-1.4757145 0.382828,-1.7384065 z m -1.091842,2.4474195 1.410213,1.410219 0.853553,2.056723 v 2.17115 l -0.851595,2.062578 -1.408259,1.40828 C 10.512805,20.394216 9.263636,20.264797 9.000165,20.171624 v -8.343269 c 0.261899,-0.0922 1.509715,-0.220452 1.736354,-0.380879 z m 10.526962,0 c 0.226643,0.16041 1.474459,0.288612 1.736358,0.380878 v 8.34327 c -0.263471,0.0932 -1.512633,0.222667 -1.740266,0.384801 l -1.408259,-1.40828 -0.851594,-2.06258 v -2.171149 l 0.853553,-2.056723 z m -6.347105,2.552839 h 2.1692 l 0.9141,0.914101 v 2.171149 l -0.912145,0.914121 h -2.171155 l -0.916053,-0.914121 v -2.171149 z m 0,4.99941 h 2.1692 l 2.060631,0.853629 1.410212,1.40826 c -0.161264,0.227127 -0.290116,1.475662 -0.382828,1.738347 h -8.34523 c -0.0927,-0.262692 -0.221563,-1.51122 -0.382828,-1.738347 l 1.408259,-1.40828 z"
+     style="opacity:0.6;fill:#ffffff;fill-opacity:1;stroke-width:2.00008;enable-background:new"
+     id="path401"
+     sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccccccccc" />
+  <path
+     id="path394"
+     style="fill:#ffffff;stroke-linecap:round;stroke-linejoin:round"
+     d="M 9,6 A 3,3 0 0 0 6,9 3,3 0 0 0 9,12 3,3 0 0 0 12,9 3,3 0 0 0 9,6 Z m 14,0 a 3,3 0 0 0 -3,3 3,3 0 0 0 3,3 3,3 0 0 0 3,-3 3,3 0 0 0 -3,-3 z m -9.5,6 A 1.5,1.5 0 0 0 12,13.5 1.5,1.5 0 0 0 13.5,15 1.5,1.5 0 0 0 15,13.5 1.5,1.5 0 0 0 13.5,12 Z m 5,0 A 1.5,1.5 0 0 0 17,13.5 1.5,1.5 0 0 0 18.5,15 1.5,1.5 0 0 0 20,13.5 1.5,1.5 0 0 0 18.5,12 Z m -5,5 A 1.5,1.5 0 0 0 12,18.5 1.5,1.5 0 0 0 13.5,20 1.5,1.5 0 0 0 15,18.5 1.5,1.5 0 0 0 13.5,17 Z m 5,0 A 1.5,1.5 0 0 0 17,18.5 1.5,1.5 0 0 0 18.5,20 1.5,1.5 0 0 0 20,18.5 1.5,1.5 0 0 0 18.5,17 Z M 9,20 a 3,3 0 0 0 -3,3 3,3 0 0 0 3,3 3,3 0 0 0 3,-3 3,3 0 0 0 -3,-3 z m 14,0 a 3,3 0 0 0 -3,3 3,3 0 0 0 3,3 3,3 0 0 0 3,-3 3,3 0 0 0 -3,-3 z" />
+</svg>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 48 48.000004"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="gnome-boxes.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="12.25"
+     inkscape:cx="23.959184"
+     inkscape:cy="24"
+     inkscape:window-width="1440"
+     inkscape:window-height="833"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#4852"
+       id="linearGradient4"
+       x1="16"
+       y1="30"
+       x2="16"
+       y2="2"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="scale(1.5)" />
+    <linearGradient
+       inkscape:collect="always"
+       id="4852">
+      <stop
+         style="stop-color:#272727;stop-opacity:1;"
+         offset="0"
+         id="stop14555" />
+      <stop
+         style="stop-color:#5d5d5d;stop-opacity:1;"
+         offset="1"
+         id="stop14557" />
+    </linearGradient>
+  </defs>
+  <rect
+     style="opacity:0.2;fill:#000000;stroke-width:3.675"
+     id="rect1"
+     width="42"
+     height="42"
+     x="3"
+     y="4"
+     ry="9" />
+  <rect
+     style="fill:url(#linearGradient4);stroke-width:1.5"
+     id="rect2"
+     width="42"
+     height="42"
+     x="3"
+     y="3"
+     ry="9" />
+  <path
+     d="M 11.000005,14.82421 V 33.17578 L 14.824225,37 h 18.35155 l 3.82422,-3.82812 V 14.82421 l -3.82422,-3.824209 H 14.828125 Z M 14.824225,13 h 18.35155 c 0.0937,0.2664 0.22456,0.51823 0.38868,0.74804 L 30.027357,17.285159 27.273447,18 H 20.730472 L 17.974612,17.287099 14.435545,13.74804 C 14.599675,13.51823 14.730525,13.2664 14.824225,13 Z m -1.07616,1.43555 3.539057,3.539059 0.71289,2.75195 v 6.54687 l -0.71289,2.751961 -3.537117,3.537109 c -0.2303,-0.16497 -0.4828,-0.296481 -0.75,-0.39062 V 14.82421 c 0.2664,-0.0937 0.51823,-0.224541 0.74806,-0.38866 z m 20.50389,0 c 0.22981,0.16412 0.48165,0.29496 0.74805,0.38866 v 18.35157 c -0.2664,0.0937 -0.51824,0.224559 -0.74805,0.388681 l -3.539058,-3.53907 -0.7129,-2.755851 v -6.54298 l 0.71486,-2.753909 z M 21.000002,19 h 5.999996 l 2.00001,2 v 6 l -2.00001,2 h -5.999996 l -2.00001,-2 v -6 z m -0.27343,11 h 6.546876 l 2.75195,0.71289 3.539057,3.53906 c -0.16412,0.229818 -0.29496,0.481651 -0.38868,0.74805 h -18.34765 c -0.0941,-0.267182 -0.22566,-0.51969 -0.39063,-0.75 l 3.537127,-3.53711 z"
+     style="color:#000000;display:inline;overflow:visible;visibility:visible;opacity:0.6;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.6;marker:none;enable-background:new"
+     id="path1716"
+     sodipodi:nodetypes="cccccccccccccccccccccccccccccccccccccccccccccccccccccc" />
+  <path
+     id="path1071"
+     style="fill:#ffffff;stroke-linecap:round;stroke-linejoin:round"
+     d="m 12,9 c -1.656854,0 -3,1.343146 -3,3 0,1.656854 1.343146,3 3,3 1.656854,0 3,-1.343146 3,-3 0,-1.656854 -1.343146,-3 -3,-3 z m 24,0 c -1.656854,0 -3,1.343146 -3,3 0,1.656854 1.343146,3 3,3 1.656854,0 3,-1.343146 3,-3 0,-1.656854 -1.343146,-3 -3,-3 z m -17.000003,8 c -1.104569,0 -2,0.895431 -2,2 0,1.104569 0.895431,2 2,2 1.10457,0 2,-0.895431 2,-2 0,-1.104569 -0.89543,-2 -2,-2 z m 10.000005,0 c -1.104569,0 -2,0.895431 -2,2 0,1.104569 0.895431,2 2,2 1.10457,0 2,-0.895431 2,-2 0,-1.104569 -0.89543,-2 -2,-2 z M 18.999997,27 c -1.104569,0 -2,0.895431 -2,2 0,1.104569 0.895431,2 2,2 1.10457,0 2,-0.895431 2,-2 0,-1.104569 -0.89543,-2 -2,-2 z m 10.000005,0 c -1.104569,0 -2,0.895431 -2,2 0,1.104569 0.895431,2 2,2 1.10457,0 2,-0.895431 2,-2 0,-1.104569 -0.89543,-2 -2,-2 z M 12,33 c -1.656854,0 -3,1.343146 -3,3 0,1.656854 1.343146,3 3,3 1.656854,0 3,-1.343146 3,-3 0,-1.656854 -1.343146,-3 -3,-3 z m 24,0 c -1.656854,0 -3,1.343146 -3,3 0,1.656854 1.343146,3 3,3 1.656854,0 3,-1.343146 3,-3 0,-1.656854 -1.343146,-3 -3,-3 z"
+     sodipodi:nodetypes="ssssssssssssssssssssssssssssssssssssssss" />
+</svg>
