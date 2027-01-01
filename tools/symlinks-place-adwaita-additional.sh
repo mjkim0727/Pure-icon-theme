@@ -1,3 +1,5 @@
+#!/bin/sh
+
 ln -s folder-adwaita-appimage-open.svg folder-appimage-open.svg;
 ln -s folder-adwaita-appimage.svg folder-appimage.svg;
 ln -s folder-adwaita-documents.svg folder-documents.svg;
